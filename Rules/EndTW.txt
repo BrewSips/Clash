@@ -1,6 +1,7 @@
 payload:
 #
-#- GeoSite,google
-#- GeoSite,category-ai-!cn
+- GeoSite,tiktok
+- GeoSite,google
+- GeoSite,category-ai-!cn
 #
-- Domain,brewsips.brewsips
+#- Domain,brewsips.brewsips
