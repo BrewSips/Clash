@@ -1,8 +1,8 @@
 payload:
 #
-- GeoSite,google
-- GeoSite,category-ai-!cn
+#- GeoSite,google
+#- GeoSite,category-ai-!cn
 #
 #- Domain-Keyword,qobuz
 #
-#- Domain,brewsips.brewsips
+- Domain,brewsips.brewsips
