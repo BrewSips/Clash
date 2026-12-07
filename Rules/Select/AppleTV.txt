@@ -1,2 +1,0 @@
-payload:
-- GeoSite,apple-tvplus
