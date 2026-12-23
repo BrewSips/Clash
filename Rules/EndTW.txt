@@ -1,8 +1,9 @@
 payload:
 #
 - GeoSite,tiktok
-- GeoSite,google
-- GeoSite,category-ai-!cn
+- GeoSite,google-gemini
+- GeoSite,openai
+- GeoSite,anthropic
 #
 
 #- Domain,brewsips.brewsips
