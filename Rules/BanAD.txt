@@ -29,7 +29,7 @@ payload:
 #
 - Domain,galaxy.bjcathay.com
 #
-- Domain,adapi.thepaper.cn
+- Domain,adpai.thepaper.cn
 #
 #- Domain-Wildcard,ads*.xhscdn.com
 #
