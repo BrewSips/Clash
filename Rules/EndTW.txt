@@ -1,6 +1,6 @@
 payload:
 #
-- GeoSite,tiktok
+#- GeoSite,tiktok
 - GeoSite,openai
 - GeoSite,anthropic
 - GeoSite,google-gemini
