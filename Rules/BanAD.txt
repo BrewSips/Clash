@@ -1,6 +1,6 @@
 payload:
 #
-#- GeoSite,category-httpdns-cn
+- GeoSite,category-httpdns-cn
 #
 - Domain-Keyword,ads.g.doubleclick
 #
@@ -11,6 +11,7 @@ payload:
 #
 - Domain,dsa-mfp.fengshows.cn
 - Domain-Keyword,pangolin-sdk-toutiao
+- Domain-Suffix,pglstatp-toutiao.com
 #
 #- Domain,ads.pubmatic.com
 #- Domain,oi-ow.pubmatic.com
@@ -33,7 +34,8 @@ payload:
 #
 #- Domain-Wildcard,ads*.xhscdn.com
 #
-#- Domain-Keyword,ad-sign.byteimg.com
-#- Domain-Wildcard,ads*.zijieapi.com
+- Domain-Keyword,ad-sign.byteimg.com
+- Domain-Wildcard,ads*.zijieapi.com
+- Domain,mon.zijieapi.com
 #
 #- Domain,brewsips.brewsips
