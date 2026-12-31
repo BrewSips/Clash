@@ -34,8 +34,8 @@ payload:
 #
 #- Domain-Wildcard,ads*.xhscdn.com
 #
-- Domain-Keyword,ad-sign.byteimg.com
-- Domain-Wildcard,ads*.zijieapi.com
 - Domain,mon.zijieapi.com
+- Domain-Wildcard,ads*.zijieapi.com
+- Domain-Keyword,ad-sign.byteimg.com
 #
 #- Domain,brewsips.brewsips
