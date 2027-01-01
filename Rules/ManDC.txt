@@ -14,6 +14,6 @@ payload:
 - Domain,www.zaobao.com
 - Domain,m.fengshows.com
 - Domain-Suffix,ctm.net
-- Domain-Suffix,withings.net
+- Domain-Keyword,withings
 #
 #- Domain,brewsips.brewsips
